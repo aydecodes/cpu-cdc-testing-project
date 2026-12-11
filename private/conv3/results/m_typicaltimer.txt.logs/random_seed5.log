@@ -1,0 +1,31 @@
+INFO test=random seed=5 corner=5 cpu MHz 146.07/146.07/146.07 p MHz 146.07/146.07 conv mode 4 start 146.07 MHz
+INFO random: ops/cpu=87 p0=32 p1=20 ev_mode=1 ext_mode=1 tmo=2
+[4274268] ERROR: CPU1: rsp_error=1 for P1 access at 92 without a timed-out request (last byte 0; xfer 1453.7 acc 2916.5 raise -1.0 rsp 4267.4)
+[5542679] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[5772679] ERROR: event_out[1] pulse high for 130.000 ns (allowed 20..60 ns)
+[5992679] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[6222679] ERROR: event_out[1] pulse high for 130.000 ns (allowed 20..60 ns)
+[6222679] ERROR: event_out[2] pulse high for 130.000 ns (allowed 20..60 ns)
+[6442679] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[18062679] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[18292679] ERROR: event_out[0] pulse high for 130.000 ns (allowed 20..60 ns)
+[18512679] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[18742679] ERROR: event_out[0] pulse high for 130.000 ns (allowed 20..60 ns)
+[18962679] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[19192679] ERROR: event_out[0] pulse high for 130.000 ns (allowed 20..60 ns)
+[19212679] ERROR: event_out[2] pulse high for 120.000 ns (allowed 20..60 ns)
+[19412679] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[19592679] ERROR: event_out[2] pulse high for 130.000 ns (allowed 20..60 ns)
+[19642679] ERROR: event_out[0] pulse high for 130.000 ns (allowed 20..60 ns)
+[19862679] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[20092679] ERROR: event_out[0] pulse high for 130.000 ns (allowed 20..60 ns)
+[20312679] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[20392679] ERROR: event_out[2] pulse high for 130.000 ns (allowed 20..60 ns)
+[20542679] ERROR: event_out[0] pulse high for 130.000 ns (allowed 20..60 ns)
+[22079196] ERROR: CPU0: rsp_error=1 for P0 access at 53 without a timed-out request (last byte 0; xfer 19231.3 acc 20726.0 raise -1.0 rsp 22072.3)
+[24142679] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[24372679] ERROR: event_out[0] pulse high for 130.000 ns (allowed 20..60 ns)
+INFO ops cpu=87/87/98 ctr=49/47/41 err=8/5/4 (definite 1 amb 2) bytes p0=260 p1=154 events=723/728/138 subs=18/25/24 ops_active max=1 conv f 40.0..200.0 changes=87
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=89.0 tmo_rsp=2181.6 idle_drop=55.4 eo_delay=1929.7 stale=38.9
+RESULT FAIL random seed=5 errors=177 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 150239175 (1ps)

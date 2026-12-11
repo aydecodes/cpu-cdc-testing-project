@@ -1,0 +1,6 @@
+﻿Copied from:
+ C:\Users\atharva\Documents\GitHub\ell305-2026\project\sobel_project
+ D:\AyDee\IIT DELHI\Semester 5\ELL305\My Project\ImageProcessor
+ on 2026-12-09T17:08:07
+
+ Vitis copied from D:\AyDee\Vitis\sobel_vitis_workspace on 2026-12-09T17:19:15; Vivado project at C:\Users\atharva\vivado_projects\sobel_project (RTL identical to GitHub copy)

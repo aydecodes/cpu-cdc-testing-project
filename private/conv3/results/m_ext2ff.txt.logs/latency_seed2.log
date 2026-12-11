@@ -1,0 +1,13 @@
+INFO test=latency seed=2 corner=2 cpu MHz 250.00/250.00/250.00 p MHz 300.00/300.00 conv mode 2 start 194.41 MHz
+[32095934] ERROR: event_out[2]: no pulse started within 2 us after event 28 (t=30090.3)
+[39655934] ERROR: event_out[2]: no pulse started within 2 us after event 34 (t=37652.3)
+[44239453] ERROR: CPU1: counter 2 read 37 does not match any counter value within 400 ns before the response (events at A=38 at B=38, subtracted 0)
+[76265934] ERROR: event_out[2]: no pulse started within 2 us after event 71 (t=74258.2)
+[90195934] ERROR: event_out[2]: no pulse started within 2 us after event 85 (t=88189.1)
+[137895934] ERROR: event_out[2]: no pulse started within 2 us after event 126 (t=135888.1)
+[141004681] ERROR: CPU0: counter 2 read 25486 after quiet period, expected 25487 (events 126, subtracted 40175)
+[144004681] ERROR: event_out[2]: 125 pulses for 126 events
+INFO ops cpu=15/12/12 ctr=7/4/4 err=0/0/0 (definite 0 amb 0) bytes p0=40 p1=40 events=90/96/126 subs=1/4/1 ops_active max=1 conv f 40.0..200.0 changes=96
+MARGIN iso_lat_p0=36.9 iso_lat_p1=119.9 ctr_lat=24.0 tmo_rsp=0.0 idle_drop=0.0 eo_delay=2073.7 stale=0.0
+RESULT FAIL latency seed=2 errors=8 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 144004681 (1ps)

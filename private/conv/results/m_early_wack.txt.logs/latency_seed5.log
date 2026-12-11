@@ -1,0 +1,46 @@
+INFO clk0 period=9.0805 ns phase=6.5525 ns
+INFO clk1 period=14.4181 ns phase=9.1699 ns
+INFO clk2 period=5.2440 ns phase=5.1564 ns
+INFO clk3 period=7.7620 ns phase=0.4913 ns
+INFO clk4 period=5.8879 ns phase=2.6590 ns
+INFO clk5 period=20.1430 ns phase=4.0125 ns
+[3525052] ERROR: CPU0: write ack before byte 0 (addr 00000037) acked by p0
+[3525052] ERROR: CPU0: write ack before byte 1 (addr 00000038) acked by p0
+[3525052] ERROR: CPU0: write ack before byte 2 (addr 00000039) acked by p0
+[3525052] ERROR: CPU0: write ack before byte 3 (addr 0000003a) acked by p0
+[3525052] ERROR: CPU0: latency 197 conv_clk cycles (> 24) p0 write
+[22838212] ERROR: CPU0: write ack before byte 0 (addr 00000054) acked by p1
+[22838212] ERROR: CPU0: write ack before byte 1 (addr 00000055) acked by p1
+[22838212] ERROR: CPU0: write ack before byte 2 (addr 00000056) acked by p1
+[22838212] ERROR: CPU0: write ack before byte 3 (addr 00000057) acked by p1
+[22838212] ERROR: CPU0: latency 206 conv_clk cycles (> 24) p1 write
+[25694837] ERROR: CPU1: write ack before byte 1 (addr 000000a5) acked by p0
+[25694837] ERROR: CPU1: write ack before byte 2 (addr 000000a6) acked by p0
+[25694837] ERROR: CPU1: response delivered without ops_active showing a slot in use
+[52901603] ERROR: CPU1: write ack before byte 0 (addr 000000cf) acked by p1
+[52901603] ERROR: CPU1: write ack before byte 1 (addr 000000d0) acked by p1
+[52901603] ERROR: CPU1: write ack before byte 2 (addr 000000d1) acked by p1
+[52901603] ERROR: CPU1: latency 197 conv_clk cycles (> 24) p1 write
+[55662350] ERROR: CPU2: write ack before byte 0 (addr 0000000d) acked by p0
+[55662350] ERROR: CPU2: write ack before byte 1 (addr 0000000e) acked by p0
+[55662350] ERROR: CPU2: write ack before byte 2 (addr 0000000f) acked by p0
+[55662350] ERROR: CPU2: latency 182 conv_clk cycles (> 24) p0 write
+[78987662] ERROR: CPU2: write ack before byte 0 (addr 0000001b) acked by p1
+[78987662] ERROR: CPU2: write ack before byte 1 (addr 0000001c) acked by p1
+[78987662] ERROR: CPU2: write ack before byte 2 (addr 0000001d) acked by p1
+[78987662] ERROR: CPU2: latency 213 conv_clk cycles (> 24) p1 write
+LAT cpu0 p0 read  max=8 min=7 n=4
+LAT cpu1 p0 read  max=10 min=8 n=4
+LAT cpu2 p0 read  max=6 min=6 n=4
+LAT cpu0 p0 write max=202 min=188 n=4
+LAT cpu1 p0 write max=0 min=-1 n=4
+LAT cpu2 p0 write max=211 min=176 n=4
+LAT cpu0 p1 read  max=8 min=7 n=4
+LAT cpu1 p1 read  max=10 min=9 n=4
+LAT cpu2 p1 read  max=6 min=6 n=4
+LAT cpu0 p1 write max=206 min=169 n=4
+LAT cpu1 p1 write max=222 min=172 n=4
+LAT cpu2 p1 write max=213 min=164 n=4
+INFO ops cpu0=16 cpu1=16 cpu2=16  p0 bytes=80 p1 bytes=80  ops_active max=1
+RESULT FAIL latency seed=5 errors=101 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 359897264 (1ps)

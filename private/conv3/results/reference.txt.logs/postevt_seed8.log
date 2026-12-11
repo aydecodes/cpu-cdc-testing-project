@@ -1,0 +1,5 @@
+INFO test=postevt seed=8 corner=8 cpu MHz 250.00/20.00/250.00 p MHz 5.00/11.91 conv mode 3 start 40.00 MHz
+INFO ops cpu=26/13/15 ctr=21/9/9 err=0/0/0 (definite 0 amb 0) bytes p0=26 p1=24 events=53/74/0 subs=0/0/0 ops_active max=1 conv f 40.0..200.0 changes=290
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=0.0 idle_drop=1210.1 eo_delay=29.9 stale=0.0
+RESULT PASS postevt seed=8 errors=0 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 153552111 (1ps)

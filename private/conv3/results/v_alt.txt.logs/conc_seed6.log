@@ -1,0 +1,5 @@
+INFO test=conc seed=6 corner=6 cpu MHz 20.00/250.00/200.41 p MHz 300.00/5.00 conv mode 3 start 40.00 MHz
+INFO ops cpu=39/36/36 ctr=3/0/0 err=0/0/0 (definite 0 amb 0) bytes p0=12 p1=348 events=27/673/838 subs=0/0/0 ops_active max=1 conv f 40.0..200.0 changes=1681
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=0.0 idle_drop=723.1 eo_delay=503.1 stale=0.0
+RESULT PASS conc seed=6 errors=0 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 898193656 (1ps)

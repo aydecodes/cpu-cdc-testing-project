@@ -1,0 +1,17 @@
+INFO test=events seed=3 corner=3 cpu MHz 250.00/250.00/250.00 p MHz 300.00/258.41 conv mode 1 start 40.34 MHz
+[4075467] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[12705467] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[20465467] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[46505467] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[50595467] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[54905467] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[60205467] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[64635467] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[75425467] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[79205467] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[89635467] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[89895467] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+INFO ops cpu=112/163/160 ctr=52/163/87 err=0/0/0 (definite 0 amb 0) bytes p0=216 p1=243 events=320/573/507 subs=69/60/74 ops_active max=1 conv f 40.0..200.0 changes=57
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=84.0 tmo_rsp=0.0 idle_drop=0.0 eo_delay=496.4 stale=57.9
+RESULT FAIL events seed=3 errors=12 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 94603161 (1ps)

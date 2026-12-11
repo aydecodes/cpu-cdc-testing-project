@@ -1,0 +1,26 @@
+INFO test=events seed=4 corner=4 cpu MHz 20.00/20.00/20.00 p MHz 300.00/300.00 conv mode 1 start 43.54 MHz
+[13983753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[23053753] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[25733753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[31453753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[47953753] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[59753753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[64183753] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[66383753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[68983753] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[73433753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[78783753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[82533753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[84833753] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[88133753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[90333753] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[95783753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[99583753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[105333753] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[110783753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[116683753] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[117833753] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+INFO ops cpu=106/166/160 ctr=46/166/80 err=0/0/0 (definite 0 amb 0) bytes p0=268 p1=212 events=417/496/719 subs=64/63/66 ops_active max=1 conv f 40.0..200.0 changes=90
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=0.0 idle_drop=0.0 eo_delay=496.5 stale=195.8
+RESULT FAIL events seed=4 errors=21 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 123317189 (1ps)

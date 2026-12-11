@@ -1,0 +1,13 @@
+INFO test=random seed=4 corner=4 cpu MHz 20.00/20.00/20.00 p MHz 300.00/300.00 conv mode 1 start 41.42 MHz
+INFO random: ops/cpu=83 p0=12 p1=47 ev_mode=2 ext_mode=2 tmo=3
+[91920162] ERROR: CPU0: counter 1 read 44556 does not match any counter value within 400 ns before the response (events at A=712 at B=712, subtracted 21691)
+[123330511] ERROR: CPU2: counter 1 read 44804 does not match any counter value within 400 ns before the response (events at A=960 at B=968, subtracted 21691)
+[139030511] ERROR: CPU2: counter 1 read 15556 does not match any counter value within 400 ns before the response (events at A=1088 at B=1088, subtracted 51067)
+[159430511] ERROR: CPU2: counter 1 read 15716 does not match any counter value within 400 ns before the response (events at A=1248 at B=1256, subtracted 51067)
+[213898981] ERROR: CPU1: counter 2 read 9626 does not match any counter value within 400 ns before the response (events at A=1263 at B=1263, subtracted 57168)
+[239048981] ERROR: CPU1: counter 1 read 29561 after quiet period, expected 29562 (events 1736, subtracted 37710)
+[239348981] ERROR: CPU1: counter 2 read 9759 after quiet period, expected 9764 (events 1396, subtracted 57168)
+INFO ops cpu=83/94/83 ctr=27/24/42 err=10/10/4 (definite 17 amb 7) bytes p0=120 p1=405 events=408/1736/1396 subs=15/19/18 ops_active max=1 conv f 40.0..200.0 changes=168
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=2261.8 idle_drop=0.0 eo_delay=496.6 stale=323.0
+RESULT FAIL random seed=4 errors=7 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 242348981 (1ps)

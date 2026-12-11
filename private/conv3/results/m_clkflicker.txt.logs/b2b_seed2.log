@@ -1,0 +1,30 @@
+INFO test=b2b seed=2 corner=2 cpu MHz 250.00/250.00/250.00 p MHz 300.00/300.00 conv mode 2 start 196.22 MHz
+[1800509] ERROR: p0_clk_req fell during a CPU access to P0
+[2322299] ERROR: p0_clk_req fell during a CPU access to P0
+[2850753] ERROR: p0_clk_req fell during a CPU access to P0
+[2902233] ERROR: p0_clk_req fell during a CPU access to P0
+[3452395] ERROR: p0_clk_req fell during a CPU access to P0
+[3827279] ERROR: p0_clk_req fell during a CPU access to P0
+[3883005] ERROR: p0_clk_req fell during a CPU access to P0
+[3938731] ERROR: p0_clk_req fell during a CPU access to P0
+[4409721] ERROR: p0_clk_req fell during a CPU access to P0
+[4934721] ERROR: p0_clk_req fell during a CPU access to P0
+[5504721] ERROR: p0_clk_req fell during a CPU access to P0
+[5554721] ERROR: p0_clk_req fell during a CPU access to P0
+[6104721] ERROR: p0_clk_req fell during a CPU access to P0
+[6154721] ERROR: p0_clk_req fell during a CPU access to P0
+[6254721] ERROR: p0_clk_req fell during a CPU access to P0
+[6304721] ERROR: p0_clk_req fell during a CPU access to P0
+[6823761] ERROR: p0_clk_req fell during a CPU access to P0
+[7148517] ERROR: p0_clk_req fell during a CPU access to P0
+[7530891] ERROR: p0_clk_req fell during a CPU access to P0
+[7593747] ERROR: p0_clk_req fell during a CPU access to P0
+[7651365] ERROR: p0_clk_req fell during a CPU access to P0
+[7792791] ERROR: p0_clk_req fell during a CPU access to P0
+[8128023] ERROR: p0_clk_req fell during a CPU access to P0
+[8683251] ERROR: p0_clk_req fell during a CPU access to P0
+[8918961] ERROR: p0_clk_req fell during a CPU access to P0
+INFO ops cpu=156/156/167 ctr=10/7/7 err=0/0/0 (definite 0 amb 0) bytes p0=1366 p1=145 events=2060/448/444 subs=4/4/3 ops_active max=1 conv f 40.0..200.0 changes=303
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=24.0 tmo_rsp=0.0 idle_drop=497.8 eo_delay=434.7 stale=0.0
+RESULT FAIL b2b seed=2 errors=1468 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 448740127 (1ps)

@@ -1,0 +1,31 @@
+INFO test=random seed=4 corner=4 cpu MHz 20.00/20.00/20.00 p MHz 300.00/300.00 conv mode 1 start 41.42 MHz
+INFO random: ops/cpu=83 p0=12 p1=47 ev_mode=2 ext_mode=2 tmo=3
+[4656585] ERROR: event_out[1]: no pulse started within 2 us after event 3 (t=2653.4)
+[4666585] ERROR: event_out[1]: no pulse started within 2 us after event 4 (t=2656.7)
+[4666585] ERROR: event_out[1]: no pulse started within 2 us after event 5 (t=2660.1)
+[4666585] ERROR: event_out[1]: no pulse started within 2 us after event 6 (t=2663.4)
+[4676585] ERROR: event_out[1]: no pulse started within 2 us after event 7 (t=2666.7)
+[4676585] ERROR: event_out[1]: no pulse started within 2 us after event 8 (t=2670.1)
+[4816585] ERROR: event_out[0]: no pulse started within 2 us after event 5 (t=2809.2)
+[4816585] ERROR: event_out[0]: no pulse started within 2 us after event 6 (t=2812.5)
+[4816585] ERROR: event_out[0]: no pulse started within 2 us after event 7 (t=2815.8)
+[4826585] ERROR: event_out[0]: no pulse started within 2 us after event 8 (t=2819.2)
+[5656585] ERROR: event_out[1]: no pulse started within 2 us after event 9 (t=3650.3)
+[5656585] ERROR: event_out[1]: no pulse started within 2 us after event 10 (t=3653.6)
+[5666585] ERROR: event_out[1]: no pulse started within 2 us after event 11 (t=3656.9)
+[5666585] ERROR: event_out[1]: no pulse started within 2 us after event 12 (t=3660.3)
+[5666585] ERROR: event_out[1]: no pulse started within 2 us after event 13 (t=3663.6)
+[5676585] ERROR: event_out[1]: no pulse started within 2 us after event 14 (t=3666.9)
+[5676585] ERROR: event_out[1]: no pulse started within 2 us after event 15 (t=3670.3)
+[5676585] ERROR: event_out[1]: no pulse started within 2 us after event 16 (t=3673.6)
+[5806585] ERROR: event_out[0]: no pulse started within 2 us after event 9 (t=3799.4)
+[5806585] ERROR: event_out[0]: no pulse started within 2 us after event 10 (t=3802.7)
+[5806585] ERROR: event_out[0]: no pulse started within 2 us after event 11 (t=3806.0)
+[5816585] ERROR: event_out[0]: no pulse started within 2 us after event 12 (t=3809.4)
+[5816585] ERROR: event_out[0]: no pulse started within 2 us after event 13 (t=3812.7)
+[5816585] ERROR: event_out[0]: no pulse started within 2 us after event 14 (t=3816.0)
+[5826585] ERROR: event_out[0]: no pulse started within 2 us after event 15 (t=3819.4)
+INFO ops cpu=83/94/83 ctr=27/24/42 err=10/10/4 (definite 17 amb 7) bytes p0=120 p1=405 events=408/1736/1396 subs=15/19/18 ops_active max=1 conv f 40.0..200.0 changes=168
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=2261.8 idle_drop=0.0 eo_delay=201211.9 stale=94.6
+RESULT FAIL random seed=4 errors=2169 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 242348981 (1ps)

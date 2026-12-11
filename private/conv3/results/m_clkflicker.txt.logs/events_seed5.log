@@ -1,0 +1,30 @@
+INFO test=events seed=5 corner=5 cpu MHz 157.26/157.26/157.26 p MHz 300.00/244.49 conv mode 1 start 157.26 MHz
+[1967696] ERROR: p0_clk_req fell during a CPU access to P0
+[2015800] ERROR: p0_clk_req fell during a CPU access to P0
+[2160112] ERROR: p0_clk_req fell during a CPU access to P0
+[2761412] ERROR: p0_clk_req fell during a CPU access to P0
+[2809516] ERROR: p0_clk_req fell during a CPU access to P0
+[3324608] ERROR: p0_clk_req fell during a CPU access to P0
+[3364608] ERROR: p0_clk_req fell during a CPU access to P0
+[3414608] ERROR: p0_clk_req fell during a CPU access to P0
+[3624608] ERROR: p0_clk_req fell during a CPU access to P0
+[3684608] ERROR: p0_clk_req fell during a CPU access to P0
+[3820888] ERROR: p0_clk_req fell during a CPU access to P0
+[3965308] ERROR: p0_clk_req fell during a CPU access to P0
+[4013448] ERROR: p0_clk_req fell during a CPU access to P0
+[4133798] ERROR: p0_clk_req fell during a CPU access to P0
+[4206008] ERROR: p0_clk_req fell during a CPU access to P0
+[4759618] ERROR: p0_clk_req fell during a CPU access to P0
+[4807758] ERROR: p0_clk_req fell during a CPU access to P0
+[5337298] ERROR: p1_clk_req fell during a CPU access to P1
+[5674878] ERROR: p1_clk_req fell during a CPU access to P1
+[6211018] ERROR: p1_clk_req fell during a CPU access to P1
+[6820268] ERROR: p0_clk_req fell during a CPU access to P0
+[6869008] ERROR: p0_clk_req fell during a CPU access to P0
+[7621818] ERROR: p1_clk_req fell during a CPU access to P1
+[7911978] ERROR: p1_clk_req fell during a CPU access to P1
+[8782458] ERROR: p1_clk_req fell during a CPU access to P1
+INFO ops cpu=106/161/160 ctr=46/161/81 err=0/0/0 (definite 0 amb 0) bytes p0=232 p1=245 events=515/1052/1128 subs=68/65/67 ops_active max=1 conv f 40.0..200.0 changes=129
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=89.0 tmo_rsp=0.0 idle_drop=531.9 eo_delay=496.4 stale=62.8
+RESULT FAIL events seed=5 errors=336 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 193978373 (1ps)

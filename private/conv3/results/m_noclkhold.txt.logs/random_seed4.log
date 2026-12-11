@@ -1,0 +1,6 @@
+INFO test=random seed=4 corner=4 cpu MHz 20.00/20.00/20.00 p MHz 300.00/300.00 conv mode 1 start 41.42 MHz
+INFO random: ops/cpu=83 p0=12 p1=47 ev_mode=2 ext_mode=2 tmo=3
+INFO ops cpu=83/91/86 ctr=27/21/45 err=8/13/6 (definite 20 amb 7) bytes p0=114 p1=413 events=504/1592/1280 subs=15/19/18 ops_active max=1 conv f 40.0..200.0 changes=155
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=2255.3 idle_drop=67.4 eo_delay=496.5 stale=181.8
+RESULT PASS random seed=4 errors=0 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 226480511 (1ps)

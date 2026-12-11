@@ -1,0 +1,9 @@
+INFO clk0 period=9.0437 ns phase=7.3064 ns
+INFO clk1 period=14.1965 ns phase=13.2340 ns
+INFO clk2 period=5.2837 ns phase=4.9550 ns
+INFO clk3 period=7.7255 ns phase=7.5695 ns
+INFO clk4 period=5.8332 ns phase=0.7636 ns
+INFO clk5 period=19.8188 ns phase=9.0334 ns
+INFO ops cpu0=326 cpu1=326 cpu2=334  p0 bytes=3162 p1 bytes=122  ops_active max=1
+RESULT PASS b2b seed=23 errors=0 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 592070264 (1ps)

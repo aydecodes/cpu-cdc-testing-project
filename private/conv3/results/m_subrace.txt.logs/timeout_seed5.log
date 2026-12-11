@@ -1,0 +1,10 @@
+INFO test=timeout seed=5 corner=5 cpu MHz 57.65/57.65/57.65 p MHz 57.65/57.65 conv mode 4 start 57.65 MHz
+[132325314] ERROR: CPU2: counter 1 read 60241 does not match any counter value within 400 ns before the response (events at A=847 at B=848, subtracted 6140)
+[206123706] ERROR: CPU2: counter 1 read 60559 does not match any counter value within 400 ns before the response (events at A=1165 at B=1165, subtracted 6140)
+[242537158] ERROR: CPU2: counter 1 read 38058 does not match any counter value within 400 ns before the response (events at A=1335 at B=1337, subtracted 28812)
+[303820668] ERROR: CPU0: counter 0 read 23703 after quiet period, expected 23704 (events 1319, subtracted 43151)
+[303959452] ERROR: CPU0: counter 1 read 38441 after quiet period, expected 38443 (events 1719, subtracted 28812)
+INFO ops cpu=43/40/90 ctr=3/0/32 err=23/15/27 (definite 53 amb 12) bytes p0=190 p1=175 events=1319/1719/291 subs=6/5/2 ops_active max=1 conv f 40.0..200.0 changes=190
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=121.4 tmo_rsp=2171.1 idle_drop=158.5 eo_delay=241.8 stale=392.3
+RESULT FAIL timeout seed=5 errors=5 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 307098236 (1ps)

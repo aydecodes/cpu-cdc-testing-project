@@ -1,0 +1,46 @@
+INFO clk0 period=9.1711 ns phase=1.6517 ns
+INFO clk1 period=14.1547 ns phase=2.7234 ns
+INFO clk2 period=5.3046 ns phase=1.6152 ns
+INFO clk3 period=7.6867 ns phase=3.0685 ns
+INFO clk4 period=5.9328 ns phase=1.0833 ns
+INFO clk5 period=19.9337 ns phase=4.6286 ns
+[2161658] ERROR: CPU0:  READ p0 addr=99 rdata=c62dcd31 expected=31cd2dc6
+[21450374] ERROR: CPU0:  READ p1 addr=bf rdata=03829c4a expected=4a9c8203
+[40730858] ERROR: CPU1:  READ p0 addr=22 rdata=75f014 expected=14f075
+[56172872] ERROR: CPU1:  READ p1 addr=06 rdata=52352c expected=2c3552
+[71449147] ERROR: CPU2:  READ p0 addr=63 rdata=1630a expected=063e9
+[86363995] ERROR: CPU2:  READ p1 addr=71 rdata=0a370 expected=0a384
+[101375182] ERROR: CPU0:  READ p0 addr=84 rdata=0b51d19e expected=9ed1510b
+[120737274] ERROR: CPU0:  READ p1 addr=85 rdata=1b03f151 expected=51f1031b
+[139978706] ERROR: CPU1:  READ p0 addr=f4 rdata=55ec4e expected=4eecd5
+[155024408] ERROR: CPU1:  READ p1 addr=f3 rdata=13e4bf expected=3fe493
+[170071723] ERROR: CPU2:  READ p0 addr=66 rdata=06c4c expected=06c2c
+[185448019] ERROR: CPU2:  READ p1 addr=38 rdata=0dbc7 expected=1dbda
+[200524502] ERROR: CPU0:  READ p0 addr=ca rdata=644be2e1 expected=e1e24b64
+[219400478] ERROR: CPU0:  READ p1 addr=9b rdata=7dd8e1e3 expected=e3e1d87d
+[238462238] ERROR: CPU1:  READ p0 addr=d9 rdata=745060 expected=605074
+[253706096] ERROR: CPU1:  READ p1 addr=03 rdata=7cdcad expected=2ddc7c
+[268768555] ERROR: CPU2:  READ p0 addr=30 rdata=0aa8f expected=1aa58
+[283948603] ERROR: CPU2:  READ p1 addr=38 rdata=0dbc7 expected=1dbda
+[298930890] ERROR: CPU0:  READ p0 addr=a8 rdata=67976a19 expected=196a9767
+[318228778] ERROR: CPU0:  READ p1 addr=ca rdata=c2ba24c6 expected=c624bac2
+[337158080] ERROR: CPU1:  READ p0 addr=f5 rdata=6c4ede expected=5e4eec
+[352175474] ERROR: CPU1:  READ p1 addr=0b rdata=4cd2a4 expected=24d2cc
+[367486603] ERROR: CPU2:  READ p0 addr=70 rdata=0c35c expected=0c35a
+[382804555] ERROR: CPU2:  READ p1 addr=3a rdata=11ab2 expected=01ac7
+LAT cpu0 p0 read  max=8 min=7 n=4
+LAT cpu1 p0 read  max=9 min=8 n=4
+LAT cpu2 p0 read  max=6 min=6 n=4
+LAT cpu0 p0 write max=7 min=7 n=4
+LAT cpu1 p0 write max=10 min=8 n=4
+LAT cpu2 p0 write max=6 min=6 n=4
+LAT cpu0 p1 read  max=8 min=7 n=4
+LAT cpu1 p1 read  max=10 min=8 n=4
+LAT cpu2 p1 read  max=7 min=6 n=4
+LAT cpu0 p1 write max=8 min=7 n=4
+LAT cpu1 p1 write max=9 min=8 n=4
+LAT cpu2 p1 write max=7 min=6 n=4
+[419493420] ERROR: P0 reg 00000001 = 2d, expected 6d
+INFO ops cpu0=16 cpu1=16 cpu2=16  p0 bytes=80 p1 bytes=80  ops_active max=1
+RESULT FAIL latency seed=4 errors=29 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 419493420 (1ps)

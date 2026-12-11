@@ -1,0 +1,25 @@
+INFO test=timeout seed=5 corner=5 cpu MHz 57.65/57.65/57.65 p MHz 57.65/57.65 conv mode 4 start 57.65 MHz
+[20319816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[32159816] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[106109816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[117319816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[142579816] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[158639816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[189699816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[201359816] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[214799816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[227509816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[240709816] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[244479816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[249869816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[272019816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[275949816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[279969816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[287919816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[292409816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[298359816] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[298969816] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+INFO ops cpu=40/40/93 ctr=0/0/35 err=22/19/33 (definite 61 amb 13) bytes p0=186 p1=171 events=1314/1771/287 subs=6/5/2 ops_active max=1 conv f 40.0..200.0 changes=188
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=104.1 tmo_rsp=2163.6 idle_drop=0.0 eo_delay=238.2 stale=56.6
+RESULT FAIL timeout seed=5 errors=20 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 303757046 (1ps)

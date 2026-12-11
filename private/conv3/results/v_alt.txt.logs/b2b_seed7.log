@@ -1,0 +1,5 @@
+INFO test=b2b seed=7 corner=7 cpu MHz 187.18/192.57/216.34 p MHz 5.00/300.00 conv mode 0 start 156.20 MHz
+INFO ops cpu=159/164/156 ctr=5/7/5 err=0/0/0 (definite 0 amb 0) bytes p0=1393 p1=147 events=1654/343/2199 subs=2/3/1 ops_active max=1 conv f 40.0..200.0 changes=1423
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=83.1 tmo_rsp=0.0 idle_drop=941.6 eo_delay=514.6 stale=0.0
+RESULT PASS b2b seed=7 errors=0 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 2289600338 (1ps)

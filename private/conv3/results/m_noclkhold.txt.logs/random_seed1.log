@@ -1,0 +1,8 @@
+INFO test=random seed=1 corner=1 cpu MHz 20.00/20.00/20.00 p MHz 5.00/5.00 conv mode 1 start 40.00 MHz
+INFO random: ops/cpu=41 p0=40 p1=16 ev_mode=2 ext_mode=1 tmo=3
+[358343596] ERROR: CPU1: counter 0 read 742 after quiet period, expected 743 (events 1390, subtracted 647)
+[358693596] ERROR: CPU1: counter 1 read 37945 after quiet period, expected 37946 (events 990, subtracted 28580)
+INFO ops cpu=41/52/41 ctr=23/18/18 err=7/1/1 (definite 9 amb 0) bytes p0=156 p1=74 events=1389/989/349 subs=4/10/15 ops_active max=1 conv f 40.0..200.0 changes=255
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=2256.8 idle_drop=250.7 eo_delay=57.1 stale=172.4
+RESULT FAIL random seed=1 errors=2 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 362043596 (1ps)

@@ -1,0 +1,35 @@
+INFO clk0 period=9.1065 ns phase=5.8154 ns
+INFO clk1 period=14.1771 ns phase=3.5613 ns
+INFO clk2 period=5.2580 ns phase=3.1143 ns
+INFO clk3 period=7.7613 ns phase=1.0253 ns
+INFO clk4 period=5.8631 ns phase=5.0892 ns
+INFO clk5 period=19.8408 ns phase=14.1822 ns
+INFO random: ops/cpu=223 p1_pct=20 max_gap=19 bp=26/48
+[1201602] ERROR: CPU1: write ack before byte 1 (addr 00000038) acked by p0
+[1201602] ERROR: CPU1: write ack before byte 2 (addr 00000039) acked by p0
+[1343382] ERROR: CPU1: write ack before byte 1 (addr 00000042) acked by p0
+[1343382] ERROR: CPU1: write ack before byte 2 (addr 00000043) acked by p0
+[1394480] ERROR: CPU0: write ack before byte 0 (addr 00000015) acked by p0
+[1394480] ERROR: CPU0: write ack before byte 1 (addr 00000016) acked by p0
+[1394480] ERROR: CPU0: write ack before byte 2 (addr 00000017) acked by p0
+[1394480] ERROR: CPU0: write ack before byte 3 (addr 00000018) acked by p0
+[1442628] ERROR: CPU1: write ack before byte 0 (addr 0000004f) acked by p0
+[1442628] ERROR: CPU1: write ack before byte 1 (addr 00000050) acked by p0
+[1442628] ERROR: CPU1: write ack before byte 2 (addr 00000051) acked by p0
+[1576600] ERROR: CPU0: write ack before byte 0 (addr 00000010) acked by p0
+[1576600] ERROR: CPU0: write ack before byte 1 (addr 00000011) acked by p0
+[1576600] ERROR: CPU0: write ack before byte 2 (addr 00000012) acked by p0
+[1576600] ERROR: CPU0: write ack before byte 3 (addr 00000013) acked by p0
+[2165706] ERROR: CPU1: write ack before byte 1 (addr 00000079) acked by p0
+[2165706] ERROR: CPU1: write ack before byte 2 (addr 0000007a) acked by p0
+[2406732] ERROR: CPU1: write ack before byte 1 (addr 00000049) acked by p0
+[2406732] ERROR: CPU1: write ack before byte 2 (addr 0000004a) acked by p0
+[2605224] ERROR: CPU1: write ack before byte 1 (addr 0000006c) acked by p0
+[2605224] ERROR: CPU1: write ack before byte 2 (addr 0000006d) acked by p0
+[2959674] ERROR: CPU1: write ack before byte 0 (addr 00000065) acked by p0
+[2959674] ERROR: CPU1: write ack before byte 1 (addr 00000066) acked by p0
+[2959674] ERROR: CPU1: write ack before byte 2 (addr 00000067) acked by p0
+[3654396] ERROR: CPU1: write ack before byte 1 (addr 00000077) acked by p0
+INFO ops cpu0=235 cpu1=223 cpu2=223  p0 bytes=1775 p1 bytes=488  ops_active max=2
+RESULT FAIL random seed=3 errors=1102 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 1970528322 (1ps)

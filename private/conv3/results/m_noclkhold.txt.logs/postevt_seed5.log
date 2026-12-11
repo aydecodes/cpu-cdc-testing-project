@@ -1,0 +1,24 @@
+INFO test=postevt seed=5 corner=5 cpu MHz 40.65/40.65/40.65 p MHz 5.00/6.30 conv mode 4 start 40.65 MHz
+[20558101] ERROR: CPU2: counter 0 read 7 after quiet period, expected 8 (events 8, subtracted 0)
+[34470977] ERROR: CPU1: counter 0 read 7 after quiet period, expected 8 (events 8, subtracted 0)
+[34667777] ERROR: CPU1: counter 1 read 9 after quiet period, expected 10 (events 10, subtracted 0)
+[49895177] ERROR: CPU1: counter 0 read 23 after quiet period, expected 24 (events 24, subtracted 0)
+[50091977] ERROR: CPU1: counter 1 read 9 after quiet period, expected 10 (events 10, subtracted 0)
+[70485377] ERROR: CPU1: counter 0 read 23 after quiet period, expected 24 (events 24, subtracted 0)
+[85934177] ERROR: CPU0: counter 0 read 35 after quiet period, expected 36 (events 36, subtracted 0)
+[106879501] ERROR: CPU2: counter 0 read 35 after quiet period, expected 36 (events 36, subtracted 0)
+[116069177] ERROR: CPU1: counter 0 read 39 after quiet period, expected 40 (events 40, subtracted 0)
+[127901777] ERROR: CPU0: counter 0 read 39 after quiet period, expected 40 (events 40, subtracted 0)
+[143252177] ERROR: CPU1: counter 0 read 56 after quiet period, expected 57 (events 57, subtracted 0)
+[154617377] ERROR: CPU0: counter 0 read 56 after quiet period, expected 57 (events 57, subtracted 0)
+[154789577] ERROR: CPU0: counter 1 read 65 after quiet period, expected 66 (events 66, subtracted 0)
+[169869377] ERROR: CPU1: counter 0 read 69 after quiet period, expected 70 (events 70, subtracted 0)
+[170066177] ERROR: CPU1: counter 1 read 65 after quiet period, expected 66 (events 66, subtracted 0)
+[181308377] ERROR: CPU1: counter 0 read 69 after quiet period, expected 70 (events 70, subtracted 0)
+[181505177] ERROR: CPU1: counter 1 read 73 after quiet period, expected 74 (events 74, subtracted 0)
+[185378101] ERROR: CPU2: counter 0 read 69 after quiet period, expected 70 (events 70, subtracted 0)
+[185574901] ERROR: CPU2: counter 1 read 73 after quiet period, expected 74 (events 74, subtracted 0)
+INFO ops cpu=15/27/16 ctr=9/21/9 err=0/0/0 (definite 0 amb 0) bytes p0=36 p1=27 events=69/73/0 subs=0/0/0 ops_active max=1 conv f 40.0..200.0 changes=113
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=123.0 tmo_rsp=0.0 idle_drop=69.1 eo_delay=29.9 stale=0.0
+RESULT FAIL postevt seed=5 errors=19 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 188771701 (1ps)

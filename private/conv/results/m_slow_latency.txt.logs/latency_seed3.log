@@ -1,0 +1,46 @@
+INFO clk0 period=9.1065 ns phase=5.8154 ns
+INFO clk1 period=14.1771 ns phase=3.5613 ns
+INFO clk2 period=5.2580 ns phase=3.1143 ns
+INFO clk3 period=7.7613 ns phase=1.0253 ns
+INFO clk4 period=5.8631 ns phase=5.0892 ns
+INFO clk5 period=19.8408 ns phase=14.1822 ns
+[2842334] ERROR: CPU0: latency 42 conv_clk cycles (> 24) p0  read
+[4672640] ERROR: CPU0: latency 43 conv_clk cycles (> 24) p0 write
+[22483976] ERROR: CPU0: latency 27 conv_clk cycles (> 24) p1  read
+[40486538] ERROR: CPU0: latency 28 conv_clk cycles (> 24) p1 write
+[42487938] ERROR: CPU1: latency 44 conv_clk cycles (> 24) p0  read
+[44458680] ERROR: CPU1: latency 45 conv_clk cycles (> 24) p0 write
+[58182984] ERROR: CPU1: latency 30 conv_clk cycles (> 24) p1  read
+[72148314] ERROR: CPU1: latency 29 conv_clk cycles (> 24) p1 write
+[73964771] ERROR: CPU2: latency 41 conv_clk cycles (> 24) p0  read
+[75883941] ERROR: CPU2: latency 42 conv_clk cycles (> 24) p0 write
+[89791351] ERROR: CPU2: latency 26 conv_clk cycles (> 24) p1  read
+[103598859] ERROR: CPU2: latency 26 conv_clk cycles (> 24) p1 write
+[105457848] ERROR: CPU0: latency 42 conv_clk cycles (> 24) p0  read
+[107488486] ERROR: CPU0: latency 43 conv_clk cycles (> 24) p0 write
+[125318034] ERROR: CPU0: latency 28 conv_clk cycles (> 24) p1  read
+[143038310] ERROR: CPU0: latency 28 conv_clk cycles (> 24) p1 write
+[144867276] ERROR: CPU1: latency 45 conv_clk cycles (> 24) p0  read
+[146852196] ERROR: CPU1: latency 44 conv_clk cycles (> 24) p0 write
+[160845882] ERROR: CPU1: latency 28 conv_clk cycles (> 24) p1  read
+[174541830] ERROR: CPU1: latency 30 conv_clk cycles (> 24) p1 write
+[176416901] ERROR: CPU2: latency 41 conv_clk cycles (> 24) p0  read
+[178425457] ERROR: CPU2: latency 41 conv_clk cycles (> 24) p0 write
+[192343383] ERROR: CPU2: latency 26 conv_clk cycles (> 24) p1  read
+[206072021] ERROR: CPU2: latency 26 conv_clk cycles (> 24) p1 write
+[207982302] ERROR: CPU0: latency 42 conv_clk cycles (> 24) p0  read
+LAT cpu0 p0 read  max=42 min=42 n=4
+LAT cpu1 p0 read  max=45 min=44 n=4
+LAT cpu2 p0 read  max=41 min=40 n=4
+LAT cpu0 p0 write max=43 min=43 n=4
+LAT cpu1 p0 write max=45 min=43 n=4
+LAT cpu2 p0 write max=42 min=40 n=4
+LAT cpu0 p1 read  max=28 min=27 n=4
+LAT cpu1 p1 read  max=30 min=28 n=4
+LAT cpu2 p1 read  max=26 min=26 n=4
+LAT cpu0 p1 write max=28 min=27 n=4
+LAT cpu1 p1 write max=30 min=29 n=4
+LAT cpu2 p1 write max=26 min=26 n=4
+INFO ops cpu0=16 cpu1=16 cpu2=16  p0 bytes=80 p1 bytes=80  ops_active max=2
+RESULT FAIL latency seed=3 errors=48 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 435119340 (1ps)

@@ -1,0 +1,21 @@
+INFO clk0 period=9.1065 ns phase=5.8154 ns
+INFO clk1 period=14.1771 ns phase=3.5613 ns
+INFO clk2 period=5.2580 ns phase=3.1143 ns
+INFO clk3 period=7.7613 ns phase=1.0253 ns
+INFO clk4 period=5.8631 ns phase=5.0892 ns
+INFO clk5 period=19.8408 ns phase=14.1822 ns
+LAT cpu0 p0 read  max=7 min=7 n=3
+LAT cpu1 p0 read  max=9 min=8 n=3
+LAT cpu2 p0 read  max=6 min=6 n=3
+LAT cpu0 p0 write max=8 min=7 n=3
+LAT cpu1 p0 write max=9 min=9 n=3
+LAT cpu2 p0 write max=6 min=6 n=3
+LAT cpu0 p1 read  max=8 min=7 n=3
+LAT cpu1 p1 read  max=9 min=9 n=3
+LAT cpu2 p1 read  max=6 min=6 n=3
+LAT cpu0 p1 write max=8 min=7 n=3
+LAT cpu1 p1 write max=9 min=9 n=3
+LAT cpu2 p1 write max=6 min=6 n=3
+INFO ops cpu0=12 cpu1=12 cpu2=12  p0 bytes=60 p1 bytes=60  ops_active max=1
+RESULT PASS latency seed=3 errors=0 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 318774722 (1ps)

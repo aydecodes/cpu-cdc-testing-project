@@ -1,0 +1,4 @@
+INFO test=timeout seed=4 corner=4 cpu MHz 20.00/20.00/20.00 p MHz 300.00/300.00 conv mode 1 start 44.10 MHz
+[1003000000] ERROR: HANG: CPU1 request outstanding for > 1 ms
+RESULT FAIL timeout seed=4 errors=1 hang
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 1003000000 (1ps)

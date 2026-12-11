@@ -1,0 +1,16 @@
+INFO test=b2b seed=5 corner=5 cpu MHz 187.79/187.79/187.79 p MHz 187.79/187.79 conv mode 4 start 187.79 MHz
+[85633504] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[93233504] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[98483504] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[103183504] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[108183504] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[110573504] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[114273504] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[121003504] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[129183504] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[134163504] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[134523504] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+INFO ops cpu=156/159/164 ctr=8/10/9 err=0/0/0 (definite 0 amb 0) bytes p0=1356 p1=148 events=779/362/124 subs=3/7/3 ops_active max=1 conv f 40.0..200.0 changes=84
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=85.2 tmo_rsp=0.0 idle_drop=0.0 eo_delay=388.9 stale=0.0
+RESULT FAIL b2b seed=5 errors=11 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 139176970 (1ps)

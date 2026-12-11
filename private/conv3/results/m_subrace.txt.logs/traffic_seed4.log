@@ -1,0 +1,22 @@
+INFO test=traffic seed=4 corner=4 cpu MHz 20.00/20.00/20.00 p MHz 300.00/300.00 conv mode 1 start 200.00 MHz
+[37138615] ERROR: CPU0: counter 2 read 64743 does not match any counter value within 400 ns before the response (events at A=87 at B=87, subtracted 879)
+[65987309] ERROR: CPU2: counter 2 read 14113 does not match any counter value within 400 ns before the response (events at A=165 at B=165, subtracted 51587)
+[69037309] ERROR: CPU2: counter 2 read 14126 does not match any counter value within 400 ns before the response (events at A=178 at B=178, subtracted 51587)
+[84587309] ERROR: CPU2: counter 0 read 38224 does not match any counter value within 400 ns before the response (events at A=350 at B=350, subtracted 27661)
+[94138615] ERROR: CPU0: counter 0 read 50150 does not match any counter value within 400 ns before the response (events at A=374 at B=378, subtracted 15759)
+[105288615] ERROR: CPU0: counter 2 read 28327 does not match any counter value within 400 ns before the response (events at A=269 at B=269, subtracted 37477)
+[110376570] ERROR: CPU1: counter 2 read 53821 does not match any counter value within 400 ns before the response (events at A=282 at B=282, subtracted 11996)
+[111587309] ERROR: CPU2: counter 2 read 53822 does not match any counter value within 400 ns before the response (events at A=283 at B=283, subtracted 11996)
+[115526570] ERROR: CPU1: counter 2 read 53834 does not match any counter value within 400 ns before the response (events at A=295 at B=295, subtracted 11996)
+[127026570] ERROR: CPU1: counter 2 read 15201 does not match any counter value within 400 ns before the response (events at A=313 at B=313, subtracted 50647)
+[131637309] ERROR: CPU2: counter 0 read 11573 does not match any counter value within 400 ns before the response (events at A=542 at B=548, subtracted 54504)
+[133338615] ERROR: CPU0: counter 2 read 15225 does not match any counter value within 400 ns before the response (events at A=340 at B=340, subtracted 50650)
+[133826570] ERROR: CPU1: counter 0 read 11589 does not match any counter value within 400 ns before the response (events at A=558 at B=558, subtracted 54504)
+[137637309] ERROR: CPU2: counter 2 read 15237 does not match any counter value within 400 ns before the response (events at A=352 at B=352, subtracted 50650)
+[140726570] ERROR: CPU1: counter 0 read 976 does not match any counter value within 400 ns before the response (events at A=574 at B=574, subtracted 65133)
+[148526570] ERROR: CPU1: counter 0 read 989 after quiet period, expected 990 (events 587, subtracted 65133)
+[149176570] ERROR: CPU1: counter 2 read 35015 after quiet period, expected 35016 (events 373, subtracted 30893)
+INFO ops cpu=100/103/100 ctr=34/28/28 err=0/0/0 (definite 0 amb 0) bytes p0=406 p1=299 events=587/666/373 subs=20/9/22 ops_active max=1 conv f 40.0..200.0 changes=117
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=0.0 idle_drop=0.0 eo_delay=492.0 stale=298.7
+RESULT FAIL traffic seed=4 errors=17 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 152176570 (1ps)

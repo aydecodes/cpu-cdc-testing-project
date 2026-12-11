@@ -1,0 +1,23 @@
+INFO test=events seed=5 corner=5 cpu MHz 157.26/157.26/157.26 p MHz 300.00/244.49 conv mode 1 start 157.26 MHz
+[7423898] ERROR: CPU1: counter 1 read 40604 does not match any counter value within 400 ns before the response (events at A=32 at B=40, subtracted 24962)
+[7981300] ERROR: CPU2: counter 1 read 36038 does not match any counter value within 400 ns before the response (events at A=40 at B=40, subtracted 29536)
+[8420002] ERROR: CPU2: counter 1 read 36035 does not match any counter value within 400 ns before the response (events at A=40 at B=48, subtracted 29539)
+[9458458] ERROR: CPU1: counter 1 read 32669 does not match any counter value within 400 ns before the response (events at A=48 at B=56, subtracted 32913)
+[11454870] ERROR: CPU1: counter 1 read 45312 does not match any counter value within 400 ns before the response (events at A=64 at B=72, subtracted 20286)
+[18344840] ERROR: CPU2: counter 1 read 28401 does not match any counter value within 400 ns before the response (events at A=120 at B=120, subtracted 37253)
+[22782724] ERROR: CPU2: counter 1 read 28433 does not match any counter value within 400 ns before the response (events at A=152 at B=160, subtracted 37253)
+[26858202] ERROR: CPU2: counter 1 read 28465 does not match any counter value within 400 ns before the response (events at A=184 at B=184, subtracted 37253)
+[28460418] ERROR: CPU2: counter 1 read 28465 does not match any counter value within 400 ns before the response (events at A=184 at B=184, subtracted 37253)
+[51489094] ERROR: CPU2: counter 1 read 24435 does not match any counter value within 400 ns before the response (events at A=320 at B=320, subtracted 41416)
+[71652414] ERROR: CPU1: counter 1 read 30253 does not match any counter value within 400 ns before the response (events at A=425 at B=425, subtracted 35703)
+[71747784] ERROR: CPU1: counter 1 read 30253 does not match any counter value within 400 ns before the response (events at A=425 at B=425, subtracted 35703)
+[73597962] ERROR: CPU1: counter 1 read 41363 does not match any counter value within 400 ns before the response (events at A=433 at B=433, subtracted 24598)
+[74194629] ERROR: CPU0: counter 1 read 7200 does not match any counter value within 400 ns before the response (events at A=433 at B=433, subtracted 58761)
+[74697896] ERROR: CPU1: counter 1 read 51012 does not match any counter value within 400 ns before the response (events at A=433 at B=433, subtracted 14949)
+[75815919] ERROR: CPU0: counter 1 read 55738 does not match any counter value within 400 ns before the response (events at A=441 at B=441, subtracted 10231)
+[88270124] ERROR: CPU2: counter 1 read 5717 does not match any counter value within 400 ns before the response (events at A=481 at B=481, subtracted 60292)
+[117531742] ERROR: CPU1: counter 1 read 4354 after quiet period, expected 4362 (events 593, subtracted 61767)
+INFO ops cpu=101/159/160 ctr=41/159/81 err=0/0/0 (definite 0 amb 0) bytes p0=232 p1=245 events=386/593/711 subs=65/65/63 ops_active max=1 conv f 40.0..200.0 changes=79
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=89.0 tmo_rsp=0.0 idle_drop=0.0 eo_delay=496.5 stale=365.4
+RESULT FAIL events seed=5 errors=18 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 120627112 (1ps)

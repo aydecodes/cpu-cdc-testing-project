@@ -1,0 +1,35 @@
+INFO clk0 period=9.0159 ns phase=8.1405 ns
+INFO clk1 period=14.1994 ns phase=1.9482 ns
+INFO clk2 period=5.3148 ns phase=4.7871 ns
+INFO clk3 period=7.6859 ns phase=1.0376 ns
+INFO clk4 period=5.9111 ns phase=2.9685 ns
+INFO clk5 period=19.8359 ns phase=11.5723 ns
+INFO random: ops/cpu=136 p1_pct=24 max_gap=49 bp=46/31
+[948022] ERROR: CPU2:  READ p0 addr=fb rdata=197d2 expected=09743
+[1074048] ERROR: CPU1:  READ p0 addr=b1 rdata=1a1971 expected=71199a
+[1293432] ERROR: CPU2:  READ p0 addr=d8 rdata=12442 expected=02467
+[1644544] ERROR: CPU0:  READ p0 addr=45 rdata=2e8c867c expected=7c868c2e
+[1798248] ERROR: CPU1:  READ p0 addr=d0 rdata=5b528c expected=0c52db
+[2522448] ERROR: CPU1:  READ p0 addr=a2 rdata=632144 expected=442163
+[3147248] ERROR: CPU1:  READ p0 addr=8f rdata=22aa8c expected=0caa22
+[4453648] ERROR: CPU1:  READ p0 addr=ce rdata=40a1db expected=5ba1c0
+[4794448] ERROR: CPU1:  READ p0 addr=cb rdata=42dc93 expected=13dc42
+[5461848] ERROR: CPU1:  READ p0 addr=cc rdata=5c93c0 expected=4093dc
+[6086648] ERROR: CPU1:  READ p0 addr=ac rdata=488f42 expected=424648
+[14179882] ERROR: CPU2:  READ p1 addr=ea rdata=0ce36 expected=0cebc
+[14626258] ERROR: CPU2:  READ p0 addr=09 rdata=13fa6 expected=03feb
+[43262248] ERROR: CPU1:  READ p0 addr=a7 rdata=74a8d1 expected=51a874
+[54364350] ERROR: CPU2:  READ p1 addr=e1 rdata=02aac expected=02a42
+[70499736] ERROR: CPU0:  READ p1 addr=63 rdata=52fec3e6 expected=e6c3fe52
+[82795048] ERROR: CPU1:  READ p0 addr=91 rdata=0cb0f8 expected=78b08c
+[83931048] ERROR: CPU1:  READ p0 addr=8c rdata=0dfbc7 expected=47fb8d
+[111865144] ERROR: CPU0:  READ p0 addr=48 rdata=7cc08eb0 expected=b08ec07c
+[112478232] ERROR: CPU0:  READ p0 addr=48 rdata=7cc08eb0 expected=b08ec07c
+[113758504] ERROR: CPU0:  READ p0 addr=34 rdata=ee061d9d expected=9d1d833f
+[122768048] ERROR: CPU1:  READ p1 addr=90 rdata=287142 expected=0b71a8
+[123066248] ERROR: CPU1:  READ p0 addr=ba rdata=350360 expected=600335
+[123421248] ERROR: CPU1:  READ p0 addr=88 rdata=1e9613 expected=13969e
+[124940648] ERROR: CPU1:  READ p0 addr=9b rdata=529e78 expected=2b9ed2
+INFO ops cpu0=136 cpu1=136 cpu2=144  p0 bytes=1046 p1 bytes=338  ops_active max=1
+RESULT FAIL random seed=2 errors=178 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 1386674571 (1ps)

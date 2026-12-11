@@ -1,0 +1,31 @@
+INFO test=random seed=1 corner=1 cpu MHz 20.00/20.00/20.00 p MHz 5.00/5.00 conv mode 1 start 40.00 MHz
+INFO random: ops/cpu=41 p0=40 p1=16 ev_mode=2 ext_mode=1 tmo=3
+[5708120] ERROR: event_out[2] pulse high for 130.000 ns (allowed 20..60 ns)
+[6658120] ERROR: event_out[2] pulse high for 130.000 ns (allowed 20..60 ns)
+[6778120] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[6978120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+[7078120] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[7188120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+[7278120] ERROR: event_out[1] pulse high for 110.000 ns (allowed 20..60 ns)
+[7388120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+[7488120] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[7598120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+[7688120] ERROR: event_out[1] pulse high for 110.000 ns (allowed 20..60 ns)
+[7798120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+[7898120] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[8008120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+[8098120] ERROR: event_out[1] pulse high for 110.000 ns (allowed 20..60 ns)
+[8208120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+[8308120] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[8418120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+[8418120] ERROR: event_out[2] pulse high for 110.000 ns (allowed 20..60 ns)
+[8508120] ERROR: event_out[1] pulse high for 110.000 ns (allowed 20..60 ns)
+[8618120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+[8718120] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[8828120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+[8918120] ERROR: event_out[1] pulse high for 110.000 ns (allowed 20..60 ns)
+[9028120] ERROR: event_out[0] pulse high for 110.000 ns (allowed 20..60 ns)
+INFO ops cpu=41/49/44 ctr=23/15/21 err=0/0/0 (definite 0 amb 0) bytes p0=163 p1=80 events=1481/1076/359 subs=4/10/15 ops_active max=1 conv f 40.0..200.0 changes=258
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=0.0 idle_drop=1008.9 eo_delay=2649.6 stale=173.0
+RESULT FAIL random seed=1 errors=2838 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 371817349 (1ps)

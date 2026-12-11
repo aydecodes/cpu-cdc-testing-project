@@ -1,0 +1,9 @@
+INFO clk0 period=9.0805 ns phase=6.5525 ns
+INFO clk1 period=14.4181 ns phase=9.1699 ns
+INFO clk2 period=5.2440 ns phase=5.1564 ns
+INFO clk3 period=7.7620 ns phase=0.4913 ns
+INFO clk4 period=5.8879 ns phase=2.6590 ns
+INFO clk5 period=20.1430 ns phase=4.0125 ns
+[776786522] ERROR: HANG: CPU0 request outstanding for > 100000 conv_clk cycles
+RESULT FAIL conc_p1_read seed=5 errors=1 hang
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 776786522 (1ps)

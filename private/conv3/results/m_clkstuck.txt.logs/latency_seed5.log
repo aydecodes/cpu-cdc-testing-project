@@ -1,0 +1,29 @@
+INFO test=latency seed=5 corner=5 cpu MHz 92.73/92.73/92.73 p MHz 92.73/92.73 conv mode 4 start 92.73 MHz
+[7904532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[11784532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[18194532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[24084532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[34414532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[38344532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[44134532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[50134532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[60304532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[64204532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[69574532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[74924532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[85434532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[89144532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[94964532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[100754532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[110934532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[114684532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[120274532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[125074532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[135234532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[139094532] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[144524532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[149574532] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+INFO ops cpu=12/15/12 ctr=4/7/4 err=0/0/0 (definite 0 amb 0) bytes p0=40 p1=40 events=77/216/149 subs=3/1/2 ops_active max=1 conv f 40.0..200.0 changes=95
+MARGIN iso_lat_p0=124.2 iso_lat_p1=151.0 ctr_lat=64.7 tmo_rsp=0.0 idle_drop=0.0 eo_delay=324.8 stale=0.0
+RESULT FAIL latency seed=5 errors=24 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 161058536 (1ps)

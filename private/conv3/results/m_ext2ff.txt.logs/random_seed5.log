@@ -1,0 +1,31 @@
+INFO test=random seed=5 corner=5 cpu MHz 146.07/146.07/146.07 p MHz 146.07/146.07 conv mode 4 start 146.07 MHz
+INFO random: ops/cpu=87 p0=32 p1=20 ev_mode=1 ext_mode=1 tmo=2
+[27324639] ERROR: CPU2: counter 2 read 301 does not match any counter value within 400 ns before the response (events at A=24 at B=24, subtracted 65258)
+[29612679] ERROR: event_out[2]: no pulse started within 2 us after event 25 (t=27611.3)
+[30062679] ERROR: event_out[2]: no pulse started within 2 us after event 26 (t=28054.5)
+[30419031] ERROR: CPU2: counter 2 read 303 does not match any counter value within 400 ns before the response (events at A=27 at B=27, subtracted 65258)
+[31430832] ERROR: CPU0: counter 2 read 303 does not match any counter value within 400 ns before the response (events at A=28 at B=28, subtracted 65258)
+[31772679] ERROR: event_out[2]: no pulse started within 2 us after event 27 (t=29765.2)
+[32445447] ERROR: CPU2: counter 2 read 47110 does not match any counter value within 400 ns before the response (events at A=28 at B=28, subtracted 18451)
+[32702679] ERROR: event_out[2]: no pulse started within 2 us after event 28 (t=30694.7)
+[32765802] ERROR: CPU0: counter 2 read 47111 does not match any counter value within 400 ns before the response (events at A=28 at B=29, subtracted 18451)
+[34702679] ERROR: event_out[2]: no pulse started within 2 us after event 29 (t=32697.0)
+[36282679] ERROR: event_out[2]: no pulse started within 2 us after event 30 (t=34276.3)
+[37172679] ERROR: event_out[2]: no pulse started within 2 us after event 31 (t=35162.8)
+[37752679] ERROR: event_out[2]: no pulse started within 2 us after event 32 (t=35748.6)
+[39152679] ERROR: event_out[2]: no pulse started within 2 us after event 33 (t=37145.6)
+[39252679] ERROR: event_out[2]: no pulse started within 2 us after event 34 (t=37246.8)
+[41222679] ERROR: event_out[2]: no pulse started within 2 us after event 35 (t=39213.5)
+[42782679] ERROR: event_out[2]: no pulse started within 2 us after event 36 (t=40778.4)
+[43185414] ERROR: CPU0: counter 2 read 53179 does not match any counter value within 400 ns before the response (events at A=37 at B=37, subtracted 12391)
+[44592679] ERROR: event_out[2]: no pulse started within 2 us after event 37 (t=42592.2)
+[46402679] ERROR: event_out[2]: no pulse started within 2 us after event 38 (t=44397.5)
+[47592679] ERROR: event_out[2]: no pulse started within 2 us after event 39 (t=45586.0)
+[48739038] ERROR: CPU1: counter 2 read 53183 does not match any counter value within 400 ns before the response (events at A=44 at B=44, subtracted 12393)
+[49542679] ERROR: event_out[2]: no pulse started within 2 us after event 41 (t=47535.2)
+[49762679] ERROR: event_out[2]: no pulse started within 2 us after event 42 (t=47753.3)
+[49812679] ERROR: event_out[2]: no pulse started within 2 us after event 43 (t=47811.7)
+INFO ops cpu=87/87/98 ctr=49/47/41 err=4/2/10 (definite 2 amb 14) bytes p0=273 p1=153 events=666/761/118 subs=18/25/24 ops_active max=1 conv f 40.0..200.0 changes=76
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=89.0 tmo_rsp=2135.7 idle_drop=54.9 eo_delay=12157.6 stale=57.1
+RESULT FAIL random seed=5 errors=114 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 133596549 (1ps)

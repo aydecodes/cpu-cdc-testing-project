@@ -1,0 +1,5 @@
+INFO test=random seed=4 corner=4 cpu MHz 20.00/20.00/20.00 p MHz 300.00/300.00 conv mode 1 start 41.42 MHz
+INFO random: ops/cpu=83 p0=12 p1=47 ev_mode=2 ext_mode=2 tmo=3
+[1002000000] ERROR: HANG: CPU0 request outstanding for > 1 ms
+RESULT FAIL random seed=4 errors=1 hang
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 1002000000 (1ps)

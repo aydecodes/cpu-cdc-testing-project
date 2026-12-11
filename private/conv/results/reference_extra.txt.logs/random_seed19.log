@@ -1,0 +1,10 @@
+INFO clk0 period=9.1439 ns phase=1.2984 ns
+INFO clk1 period=14.1859 ns phase=12.8538 ns
+INFO clk2 period=5.2548 ns phase=2.9821 ns
+INFO clk3 period=7.6606 ns phase=4.5182 ns
+INFO clk4 period=5.8634 ns phase=4.8162 ns
+INFO clk5 period=20.0233 ns phase=7.1563 ns
+INFO random: ops/cpu=206 p1_pct=25 max_gap=6 bp=28/31
+INFO ops cpu0=206 cpu1=214 cpu2=206  p0 bytes=1580 p1 bytes=504  ops_active max=1
+RESULT PASS random seed=19 errors=0 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 2072773708 (1ps)

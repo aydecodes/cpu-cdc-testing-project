@@ -1,0 +1,28 @@
+INFO test=random seed=2 corner=2 cpu MHz 250.00/250.00/250.00 p MHz 300.00/300.00 conv mode 2 start 192.60 MHz
+INFO random: ops/cpu=99 p0=7 p1=36 ev_mode=3 ext_mode=3 tmo=6
+[11577210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[14427210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[20567210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[27187210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[43667210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[57587210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[62327210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[69567210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[77947210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[91707210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[109567210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[143477210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[146517210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[154237210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[165797210] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[167477210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[172257210] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[174667210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[178197210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[187567210] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[189717210] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[192467210] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+INFO ops cpu=99/99/110 ctr=61/52/57 err=13/11/10 (definite 1 amb 33) bytes p0=98 p1=307 events=285/1367/518 subs=34/32/37 ops_active max=1 conv f 40.0..200.0 changes=139
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=80.0 tmo_rsp=2135.2 idle_drop=0.0 eo_delay=492.0 stale=4.5
+RESULT FAIL random seed=2 errors=22 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 197049866 (1ps)

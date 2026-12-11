@@ -1,0 +1,31 @@
+INFO test=random seed=2 corner=2 cpu MHz 250.00/250.00/250.00 p MHz 300.00/300.00 conv mode 2 start 192.60 MHz
+INFO random: ops/cpu=99 p0=7 p1=36 ev_mode=3 ext_mode=3 tmo=6
+[5456776] ERROR: CPU0: rsp_error=1 for P1 access at 49 without a timed-out request (last byte 0; xfer 3360.8 acc 4109.3 raise -1.0 rsp 5452.8)
+[10673866] ERROR: CPU2: rsp_error=1 for P0 access at e1 without a timed-out request (last byte 0; xfer 8785.9 acc 9320.4 raise -1.0 rsp 10669.9)
+[12244776] ERROR: CPU0: rsp_error=1 for P1 access at 52 without a timed-out request (last byte 0; xfer 10860.8 acc 10895.2 raise -1.0 rsp 12240.8)
+[13278478] ERROR: CPU1: rsp_error=1 for P0 access at bb without a timed-out request (last byte 0; xfer 9246.5 acc 11917.6 raise -1.0 rsp 13274.5)
+[15224776] ERROR: CPU0: rsp_error=1 for P1 access at 69 without a timed-out request (last byte 2; xfer 13188.8 acc 13859.2 raise -1.0 rsp 15220.8)
+[18694478] ERROR: CPU1: rsp_error=1 for P1 access at 93 without a timed-out request (last byte 2; xfer 14990.5 acc 17293.2 raise -1.0 rsp 18690.5)
+[20618478] ERROR: CPU1: rsp_error=1 for P0 access at ae without a timed-out request (last byte 1; xfer 19142.5 acc 19213.6 raise -1.0 rsp 20614.5)
+[22017866] ERROR: CPU2: rsp_error=1 for P1 access at e1 without a timed-out request (last byte 1; xfer 20381.9 acc 20636.1 raise -1.0 rsp 22013.9)
+[24397210] ERROR: event_out[2] pulse high for 120.000 ns (allowed 20..60 ns)
+[24627210] ERROR: event_out[2] pulse high for 130.000 ns (allowed 20..60 ns)
+[26593866] ERROR: CPU2: rsp_error=1 for P1 access at 0e without a timed-out request (last byte 2; xfer 22345.9 acc 25217.0 raise -1.0 rsp 26589.9)
+[29977210] ERROR: event_out[1] pulse high for 130.000 ns (allowed 20..60 ns)
+[30147210] ERROR: event_out[1] pulse high for 70.000 ns (allowed 20..60 ns)
+[31130478] ERROR: CPU1: rsp_error=1 for P1 access at 85 without a timed-out request (last byte 0; xfer 27166.5 acc 29391.2 raise -1.0 rsp 31126.5)
+[33432776] ERROR: CPU0: rsp_error=1 for P1 access at 53 without a timed-out request (last byte 3; xfer 29288.8 acc 31908.4 raise 33415.4 rsp 33428.8)
+[38086478] ERROR: CPU1: rsp_error=1 for P1 access at c1 without a timed-out request (last byte 2; xfer 35778.5 acc 36673.1 raise -1.0 rsp 38082.5)
+[41986478] ERROR: CPU1: rsp_error=1 for P1 access at bd without a timed-out request (last byte 0; xfer 40558.5 acc 40588.5 raise -1.0 rsp 41982.5)
+[42927210] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[44694478] ERROR: CPU1: rsp_error=1 for P0 access at 9d without a timed-out request (last byte 2; xfer 43194.5 acc 43302.5 raise -1.0 rsp 44690.5)
+[45205866] ERROR: CPU2: rsp_error=1 for P1 access at e5 without a timed-out request (last byte 0; xfer 41245.9 acc 43815.8 raise -1.0 rsp 45201.9)
+[48761866] ERROR: CPU2: rsp_error=1 for P1 access at 24 without a timed-out request (last byte 0; xfer 45221.9 acc 47373.2 raise -1.0 rsp 48757.9)
+[51732776] ERROR: CPU0: rsp_error=1 for P1 access at 7a without a timed-out request (last byte 2; xfer 49268.8 acc 50337.1 raise -1.0 rsp 51728.8)
+[53577210] ERROR: event_out[1] pulse high for 100.000 ns (allowed 20..60 ns)
+[53707210] ERROR: event_out[2] pulse high for 130.000 ns (allowed 20..60 ns)
+[53807210] ERROR: event_out[1] pulse high for 130.000 ns (allowed 20..60 ns)
+INFO ops cpu=99/99/110 ctr=61/52/57 err=15/22/12 (definite 0 amb 0) bytes p0=84 p1=312 events=393/1123/442 subs=34/32/37 ops_active max=1 conv f 40.0..200.0 changes=120
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=80.0 tmo_rsp=0.0 idle_drop=87.2 eo_delay=712.4 stale=12.9
+RESULT FAIL random seed=2 errors=78 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 167905866 (1ps)

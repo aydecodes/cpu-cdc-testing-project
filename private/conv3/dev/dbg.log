@@ -1,0 +1,16 @@
+INFO test=timeout seed=2 corner=2 cpu MHz 250.00/250.00/250.00 p MHz 300.00/300.00 conv mode 2 start 195.99 MHz
+DBG 44619.0 tmo busy=0 timer=200 acc_s=0 rsp_s=0 dec=0/1 | p0 state=0 acc=0 rspv=0 req=1
+DBG 44625.7 tmo busy=0 timer=200 acc_s=0 rsp_s=0 dec=0/1 | p0 state=1 acc=0 rspv=0 req=1
+DBG 44629.0 tmo busy=0 timer=200 acc_s=0 rsp_s=0 dec=0/1 | p0 state=2 acc=1 rspv=0 req=1
+DBG 44647.3 tmo busy=0 timer=200 acc_s=1 rsp_s=0 dec=0/1 | p0 state=2 acc=1 rspv=0 req=1
+DBG 44657.3 tmo busy=1 timer=0 acc_s=1 rsp_s=0 dec=0/1 | p0 state=2 acc=1 rspv=0 req=1
+DBG 46657.3 tmo busy=0 timer=200 acc_s=1 rsp_s=0 dec=1/1 | p0 state=2 acc=1 rspv=0 req=1
+DBG 46666.1 tmo busy=0 timer=200 acc_s=1 rsp_s=0 dec=1/1 | p0 state=4 acc=1 rspv=0 req=1
+[46693354] ERROR: CPU0: rsp_error=1 for P0 access at 7a without a timed-out request (last byte 0; xfer 44597.4 acc 44629.0 raise 45374.6 rsp 46689.4)
+[78009447] ERROR: CPU2: rsp_error=1 for P1 access at 18 without a timed-out request (last byte 0; xfer 75917.4 acc 75951.6 raise 76669.2 rsp 78005.4)
+[203217447] ERROR: CPU2: rsp_error=1 for P1 access at fd without a timed-out request (last byte 0; xfer 201125.4 acc 201158.7 raise 202535.2 rsp 203213.4)
+[213169447] ERROR: CPU2: rsp_error=1 for P0 access at 07 without a timed-out request (last byte 0; xfer 210817.4 acc 211114.9 raise 211257.4 rsp 213165.4)
+INFO ops cpu=43/40/90 ctr=3/0/33 err=23/20/26 (definite 1 amb 64) bytes p0=166 p1=192 events=1225/1487/226 subs=9/7/6 ops_active max=1 conv f 40.0..200.0 changes=163
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=24.0 tmo_rsp=2110.1 idle_drop=34.9 eo_delay=455.7 stale=3.9
+RESULT FAIL timeout seed=2 errors=4 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 234917354 (1ps)

@@ -1,0 +1,5 @@
+INFO test=timeout seed=1 corner=1 cpu MHz 20.00/20.00/20.00 p MHz 5.00/5.00 conv mode 1 start 44.14 MHz
+INFO ops cpu=40/43/90 ctr=0/3/33 err=22/13/28 (definite 63 amb 0) bytes p0=172 p1=184 events=364/547/617 subs=4/7/8 ops_active max=1 conv f 40.0..200.0 changes=443
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=2262.1 idle_drop=1269.7 eo_delay=128.8 stale=144.3
+RESULT PASS timeout seed=1 errors=0 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 644890159 (1ps)

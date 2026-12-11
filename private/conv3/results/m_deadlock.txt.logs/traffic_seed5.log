@@ -1,0 +1,4 @@
+INFO test=traffic seed=5 corner=5 cpu MHz 194.56/194.56/194.56 p MHz 194.56/194.56 conv mode 4 start 194.56 MHz
+[1002000000] ERROR: HANG: CPU0 request outstanding for > 1 ms
+RESULT FAIL traffic seed=5 errors=1 hang
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 1002000000 (1ps)

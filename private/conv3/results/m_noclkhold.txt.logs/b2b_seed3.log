@@ -1,0 +1,6 @@
+INFO test=b2b seed=3 corner=3 cpu MHz 250.00/250.00/250.00 p MHz 5.00/5.00 conv mode 1 start 44.25 MHz
+[2481068934] ERROR: CPU0: counter 0 read 64075 after quiet period, expected 64076 (events 1658, subtracted 3118)
+INFO ops cpu=171/156/156 ctr=8/5/6 err=0/0/0 (definite 0 amb 0) bytes p0=1382 p1=173 events=1657/321/2432 subs=3/2/3 ops_active max=1 conv f 40.0..200.0 changes=1728
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=80.0 tmo_rsp=0.0 idle_drop=151.9 eo_delay=68.9 stale=0.0
+RESULT FAIL b2b seed=3 errors=1 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 2484216934 (1ps)

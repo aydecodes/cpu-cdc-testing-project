@@ -1,0 +1,30 @@
+INFO test=timeout seed=3 corner=3 cpu MHz 250.00/250.00/250.00 p MHz 5.00/5.00 conv mode 1 start 42.96 MHz
+[7241487] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[7411487] ERROR: event_out[2] pulse high for 120.000 ns (allowed 20..60 ns)
+[7451487] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[8521487] ERROR: event_out[1] pulse high for 130.000 ns (allowed 20..60 ns)
+[8921487] ERROR: event_out[1] pulse high for 130.000 ns (allowed 20..60 ns)
+[9041487] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[9251487] ERROR: CPU2: no response 2.6 us after P0 accepted byte 0 whose response was not raised within 2.1 us
+[9271487] ERROR: event_out[2] pulse high for 130.000 ns (allowed 20..60 ns)
+[9311487] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[9851487] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[9921487] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[10061487] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[10446568] ERROR: P0: CPU2 byte 1 sent after byte 0 timed out (response raised 2800.0 ns after acceptance)
+[11101487] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[11251487] ERROR: event_out[2] pulse high for 120.000 ns (allowed 20..60 ns)
+[11321487] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[11641487] ERROR: event_out[0] pulse high for 120.000 ns (allowed 20..60 ns)
+[12121487] ERROR: CPU1: no response 2.6 us after P1 accepted byte 1 whose response was not raised within 2.1 us
+[12321487] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[12769539] ERROR: CPU2: P0 access at a9: a request timed out (response not raised within 2.1 us) but rsp_error=0
+[12771487] ERROR: event_out[2] pulse high for 120.000 ns (allowed 20..60 ns)
+[13821487] ERROR: event_out[2] pulse high for 120.000 ns (allowed 20..60 ns)
+[13921278] ERROR: P1: CPU1 byte 2 sent after byte 1 timed out (response raised 3200.0 ns after acceptance)
+[14311487] ERROR: event_out[1] pulse high for 120.000 ns (allowed 20..60 ns)
+[14361487] ERROR: event_out[2] pulse high for 120.000 ns (allowed 20..60 ns)
+INFO ops cpu=43/40/90 ctr=3/0/32 err=0/1/0 (definite 1 amb 0) bytes p0=237 p1=217 events=572/594/754 subs=3/4/5 ops_active max=1 conv f 40.0..200.0 changes=538
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=80.0 tmo_rsp=3224.4 idle_drop=1152.8 eo_delay=331.9 stale=0.0
+RESULT FAIL timeout seed=3 errors=2028 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 808803560 (1ps)

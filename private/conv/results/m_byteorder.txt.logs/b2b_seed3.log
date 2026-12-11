@@ -1,0 +1,34 @@
+INFO clk0 period=9.1065 ns phase=5.8154 ns
+INFO clk1 period=14.1771 ns phase=3.5613 ns
+INFO clk2 period=5.2580 ns phase=3.1143 ns
+INFO clk3 period=7.7613 ns phase=1.0253 ns
+INFO clk4 period=5.8631 ns phase=5.0892 ns
+INFO clk5 period=19.8408 ns phase=14.1822 ns
+[1121300] ERROR: CPU0:  READ p0 addr=d8 rdata=8eb4f961 expected=61f9b48e
+[1229958] ERROR: CPU1:  READ p0 addr=71 rdata=16da05 expected=05da96
+[1376268] ERROR: CPU0:  READ p0 addr=14 rdata=7cf7e393 expected=93e3f77c
+[1514789] ERROR: CPU2:  READ p0 addr=a3 rdata=0b404 expected=0b42c
+[1726188] ERROR: CPU1:  READ p0 addr=32 rdata=70b040 expected=40b070
+[1886204] ERROR: CPU0:  READ p0 addr=02 rdata=db9e7923 expected=23799edb
+[2019557] ERROR: CPU2:  READ p0 addr=bb rdata=193dd expected=19357
+[2132066] ERROR: CPU0:  READ p0 addr=db rdata=61af7e37 expected=377eaf61
+[2271941] ERROR: CPU2:  READ p0 addr=91 rdata=1d8ce expected=0d845
+[2477622] ERROR: CPU1:  READ p0 addr=37 rdata=47d478 expected=78d4c7
+[2524325] ERROR: CPU2:  READ p0 addr=9f rdata=06354 expected=063a8
+[2732826] ERROR: CPU1:  READ p0 addr=49 rdata=32f61b expected=1b3132
+[2776709] ERROR: CPU2:  READ p0 addr=b5 rdata=00363 expected=1030e
+[2896970] ERROR: CPU0:  READ p0 addr=e1 rdata=0b99306e expected=6e30990b
+[2973852] ERROR: CPU1:  READ p0 addr=6f rdata=611f96 expected=161fe1
+[3142832] ERROR: CPU0:  READ p0 addr=14 rdata=46f7e393 expected=93e3f7a3
+[3243234] ERROR: CPU1:  READ p0 addr=65 rdata=51034e expected=4e0351
+[3533861] ERROR: CPU2:  READ p0 addr=b2 rdata=16b01 expected=06bd7
+[3786245] ERROR: CPU2:  READ p0 addr=94 rdata=10c49 expected=10cd5
+[4038629] ERROR: CPU2:  READ p0 addr=81 rdata=041ef expected=1417c
+[4505076] ERROR: CPU1:  READ p0 addr=57 rdata=2cef39 expected=39efac
+[4543397] ERROR: CPU2:  READ p0 addr=c4 rdata=08c99 expected=18cb0
+[4654428] ERROR: CPU0:  READ p0 addr=f9 rdata=19af1629 expected=290b19af
+[4760280] ERROR: CPU1:  READ p0 addr=37 rdata=47d478 expected=78d4c7
+[5001306] ERROR: CPU1:  READ p0 addr=46 rdata=138a31 expected=768aee
+INFO ops cpu0=338 cpu1=326 cpu2=326  p0 bytes=3158 p1 bytes=150  ops_active max=1
+RESULT FAIL b2b seed=3 errors=405 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 706292572 (1ps)

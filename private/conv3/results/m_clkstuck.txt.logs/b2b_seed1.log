@@ -1,0 +1,20 @@
+INFO test=b2b seed=1 corner=1 cpu MHz 20.00/20.00/20.00 p MHz 5.00/5.00 conv mode 1 start 42.85 MHz
+[1988021703] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[2030071703] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[2069011703] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[2150511703] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[2171471703] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[2191011703] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[2264221703] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[2274611703] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[2297621703] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[2330621703] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[2362921703] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[2390411703] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[2416811703] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+[2426911703] ERROR: p1_clk_req still 1 more than 2 us after P1 became idle
+[2431611703] ERROR: p0_clk_req still 1 more than 2 us after P0 became idle
+INFO ops cpu=159/164/156 ctr=8/2/4 err=0/0/0 (definite 0 amb 0) bytes p0=1396 p1=150 events=1699/307/2351 subs=2/1/1 ops_active max=1 conv f 40.0..200.0 changes=1710
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=200.0 tmo_rsp=0.0 idle_drop=0.0 eo_delay=64.8 stale=181.6
+RESULT FAIL b2b seed=1 errors=15 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 2437052319 (1ps)

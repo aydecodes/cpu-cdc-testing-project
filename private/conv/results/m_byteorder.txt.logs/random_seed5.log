@@ -1,0 +1,35 @@
+INFO clk0 period=9.0805 ns phase=6.5525 ns
+INFO clk1 period=14.4181 ns phase=9.1699 ns
+INFO clk2 period=5.2440 ns phase=5.1564 ns
+INFO clk3 period=7.7620 ns phase=0.4913 ns
+INFO clk4 period=5.8879 ns phase=2.6590 ns
+INFO clk5 period=20.1430 ns phase=4.0125 ns
+INFO random: ops/cpu=179 p1_pct=8 max_gap=21 bp=11/34
+[1182412] ERROR: CPU0:  READ p0 addr=6d rdata=45cd9f96 expected=969fcd45
+[1250606] ERROR: CPU2:  READ p0 addr=11 rdata=050b9 expected=15048
+[1371671] ERROR: CPU1:  READ p0 addr=99 rdata=48bc36 expected=36bc48
+[1512806] ERROR: CPU2:  READ p0 addr=0c rdata=10590 expected=00591
+[1769762] ERROR: CPU2:  READ p0 addr=d9 rdata=0685e expected=06864
+[2031962] ERROR: CPU2:  READ p0 addr=e6 rdata=1aa7b expected=1aa19
+[2525111] ERROR: CPU1:  READ p0 addr=b5 rdata=3d6c97 expected=176c3d
+[2582582] ERROR: CPU2:  READ p0 addr=fc rdata=18d7a expected=08d57
+[2842307] ERROR: CPU1:  READ p0 addr=c3 rdata=6597cc expected=4c9770
+[3246011] ERROR: CPU1:  READ p0 addr=ac rdata=1a7c7e expected=7e7c1a
+[3548789] ERROR: CPU1:  READ p0 addr=8c rdata=3f0e0e expected=0e0ebf
+[4341779] ERROR: CPU1:  READ p0 addr=b1 rdata=1eb522 expected=22b59e
+[5163605] ERROR: CPU1:  READ p0 addr=a9 rdata=4b013c expected=3c014b
+[5538473] ERROR: CPU1:  READ p0 addr=c3 rdata=6597cc expected=4c9770
+[6576569] ERROR: CPU1:  READ p0 addr=9b rdata=36989e expected=1e9836
+[7600247] ERROR: CPU1:  READ p0 addr=b9 rdata=7446ff expected=7f4674
+[8609507] ERROR: CPU1:  READ p0 addr=c1 rdata=702701 expected=2727e5
+[9042047] ERROR: CPU1:  READ p0 addr=a7 rdata=14474b expected=4b4714
+[9344825] ERROR: CPU1:  READ p0 addr=96 rdata=171dd4 expected=541d17
+[9777365] ERROR: CPU1:  READ p0 addr=c3 rdata=011f46 expected=6a1fa7
+[10123397] ERROR: CPU1:  READ p0 addr=c7 rdata=6ae31f expected=1fe346
+[10512683] ERROR: CPU1:  READ p0 addr=ba rdata=46ff71 expected=6eff46
+[11002895] ERROR: CPU1:  READ p0 addr=cd rdata=653297 expected=173265
+[11507525] ERROR: CPU1:  READ p0 addr=c5 rdata=5bf1ea expected=46395b
+[12242843] ERROR: CPU1:  READ p0 addr=ac rdata=1a7c7e expected=7e7c1a
+INFO ops cpu0=179 cpu1=179 cpu2=187  p0 bytes=1661 p1 bytes=153  ops_active max=1
+RESULT FAIL random seed=5 errors=299 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv/grader/tb_conv.sv:412: $finish called at 662762742 (1ps)

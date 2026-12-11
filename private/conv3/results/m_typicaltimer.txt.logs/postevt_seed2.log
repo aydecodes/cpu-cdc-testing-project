@@ -1,0 +1,16 @@
+INFO test=postevt seed=2 corner=2 cpu MHz 250.00/250.00/250.00 p MHz 5.00/7.77 conv mode 2 start 40.00 MHz
+[18392857] ERROR: CPU1: rsp_error=1 for P1 access at c7 without a timed-out request (last byte 0; xfer 15952.9 acc 16998.8 raise -1.0 rsp 18388.9)
+[34290758] ERROR: CPU0: rsp_error=1 for P1 access at 47 without a timed-out request (last byte 0; xfer 32534.8 acc 32943.8 raise -1.0 rsp 34286.8)
+[35171318] ERROR: event_out[1] pulse high for 90.000 ns (allowed 20..60 ns)
+[36536857] ERROR: CPU1: rsp_error=1 for P1 access at 93 without a timed-out request (last byte 0; xfer 32656.9 acc 35131.6 raise -1.0 rsp 36532.9)
+[57146758] ERROR: CPU0: rsp_error=1 for P1 access at 36 without a timed-out request (last byte 1; xfer 53310.8 acc 55781.2 raise -1.0 rsp 57142.8)
+[59320857] ERROR: CPU1: rsp_error=1 for P1 access at a0 without a timed-out request (last byte 0; xfer 53332.9 acc 57969.0 raise -1.0 rsp 59316.9)
+[78472857] ERROR: CPU1: rsp_error=1 for P1 access at a4 without a timed-out request (last byte 0; xfer 76204.9 acc 77112.4 raise -1.0 rsp 78468.9)
+[80684032] ERROR: CPU2: rsp_error=1 for P1 access at 18 without a timed-out request (last byte 0; xfer 76388.0 acc 79300.2 raise -1.0 rsp 80680.0)
+[101850758] ERROR: CPU0: rsp_error=1 for P1 access at 70 without a timed-out request (last byte 0; xfer 100054.8 acc 100466.2 raise -1.0 rsp 101846.8)
+[104052857] ERROR: CPU1: rsp_error=1 for P1 access at af without a timed-out request (last byte 0; xfer 100104.9 acc 102654.0 raise -1.0 rsp 104048.9)
+[118680857] ERROR: CPU1: rsp_error=1 for P1 access at aa without a timed-out request (last byte 0; xfer 116476.9 acc 117294.3 raise -1.0 rsp 118676.9)
+INFO ops cpu=9/26/23 ctr=3/18/18 err=3/6/1 (definite 0 amb 0) bytes p0=30 p1=11 events=69/44/0 subs=0/0/0 ops_active max=1 conv f 40.0..200.0 changes=102
+MARGIN iso_lat_p0=0.0 iso_lat_p1=0.0 ctr_lat=24.0 tmo_rsp=0.0 idle_drop=1178.4 eo_delay=78.4 stale=0.0
+RESULT FAIL postevt seed=2 errors=11 done
+/mnt/c/Users/atharva/Machina/spaces/space_e78d992ba34aa7913fad2b9fd4ce200fdc238689843f3f6c5525fe4cbc7eb6f6/private/conv3/grader/tb_conv3.sv:736: $finish called at 128884032 (1ps)
